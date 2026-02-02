@@ -1,0 +1,157 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body,
+html {
+  font-family: Arial, sans-serif;
+}
+.wrapper{
+    min-height: 100vh;
+    width: 100%;
+    background-color: black;
+}
+
+.header {
+    width: calc(100% - 20px);   /* 👈 important */
+    background-color: #333;
+    color: white;
+    position: sticky;
+    top: 15px;
+    border-radius: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 auto;           
+    padding: 15px 40px;
+    overflow: hidden;
+}
+
+
+
+h2 {
+  margin: 0;
+  font-size: 36px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+}
+.contact-btn {
+  padding: 6px 14px;
+  background: transparent;
+  border: 1px solid #f5c26b;
+  color: #f5c26b;
+  border-radius: 30px;
+  cursor: pointer;
+  text-decoration: none;
+  font-size: 14px;
+}
+.main{
+    min-height: calc(100vh - 80px);
+    background:black;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding: 0 120px;
+}
+
+
+.left-side {
+  color: white;
+}
+
+.hello {
+  color: #f5c26b;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.left-side h1 {
+  font-size: 64px;
+  line-height: 1.1;
+}
+
+.gold {
+  color: #f5c26b;
+}
+
+.role {
+  margin-top: 15px;
+  color: #ccc;
+  font-size: 20px;
+}
+.right-side img {
+  width: 420px;
+  border-radius: 20px;
+  object-fit: cover;
+}
+.hero-buttons {
+  margin-top: 30px;
+  display: flex;
+  gap: 15px;
+}
+
+.hire-me-btn {
+  background: #f5c26b;
+  color: black;
+  padding: 12px 26px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.work-btn {
+  background: transparent;
+  border: 1px solid #f5c26b;
+  color: #f5c26b;
+  padding: 12px 26px;
+  border-radius: 30px;
+  cursor: pointer;
+}
+.right-side {
+  width: 45%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.right-side img {
+  width: 420px;
+  max-width: 100%;
+  border-radius: 25px;
+  object-fit: cover;
+  box-shadow: 0 0 60px rgba(245, 194, 107, 0.25);
+}
+
+.left-side{
+    animation: fadeUp 1.2s ease forwards;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform: translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform: translateY(0);
+    }
+}
+
+.role{
+    margin-top:15px;
+    color:#ccc;
+    font-size:20px;
+    min-height:70px;
+    line-height:25px;
+}
